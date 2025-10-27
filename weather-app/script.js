@@ -1,7 +1,7 @@
 const weatherData = document.querySelector(".weatherData")
 const city = document.querySelector(".city")
 const dataDetails = document.querySelector(".dataDetails")
-const apiKey = "c5dc67a65da8a0d6cf233f0272f25cd5";
+const apiKey = import.meta.env.API_OpenWeather
 
 weatherData.addEventListener("submit", async event => {
     event.preventDefault();
