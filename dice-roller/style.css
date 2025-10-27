@@ -1,0 +1,27 @@
+#container{
+    text-align: center;
+    font-family: Arial, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+#btn{
+    font-size: 2em;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(57, 4, 107);
+    color: aliceblue;
+    cursor: pointer;
+}
+
+#btn:hover{
+    background-color: rgb(128, 0, 255);
+}
+
+#numOfDice{
+    font-size: 2em;
+    width: 100px;
+    text-align: center;
+    font-weight: bold;
+}

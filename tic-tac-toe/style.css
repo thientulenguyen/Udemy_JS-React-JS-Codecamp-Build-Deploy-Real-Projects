@@ -1,0 +1,21 @@
+#mainContainer{
+    text-align: center;
+    font-family: cursive;
+}
+
+.cell{
+    width: 80px;
+    height: 80px;
+    border: 3px solid;
+    box-shadow: 0 0 0 3px;
+    line-height: 75px;
+    font-size: 70px;
+    cursor: pointer;
+}
+
+#gameCells{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 222px;
+    margin: auto;
+}

@@ -1,0 +1,26 @@
+body{
+    background-color: greenyellow;
+}
+
+#mainContainer{
+    text-align: center;
+}
+
+#gameContainer{
+    border: 3px solid;
+}
+
+#gameScore{
+    font-family: cursive;
+    font-size: 75px;
+}
+
+#btnRestart{
+    font-family: cursive;
+    font-size: 20px;
+    border: 3px solid;
+    width: 100px;
+    border-radius: 50px;
+    margin: auto;
+    cursor: pointer;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="container">
+      <h1>Password Generator</h1>
+      <br />
+      <p id="passOutput"></p>
+      <label for="toPasswordLength">Password Length: </label>
+      <input type="text" name="passwordLength" id="toPasswordLength" /><br />
+      <input type="checkbox" name="lowerCaseChar" id="toLowerCaseChar" />
+      <label for="toLowerCaseChar">Lower Case Char</label><br />
+      <input type="checkbox" name="upperCaseChar" id="toUpperCaseChar" />
+      <label for="toUpperCaseChar">Upper Case Char</label><br />
+      <input type="checkbox" name="number" id="toNumber" />
+      <label for="toNumber">Number</label><br />
+      <input type="checkbox" name="symbol" id="toSymbol" />
+      <label for="toSymbol">Symbol</label><br />
+      <button type="button" onclick="passwordGenerator()" id="btn">
+        Generator
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size: 3rem;
+    color: grey;
+}
+
+#games{
+    margin-bottom: 40px;
+}
+
+#games button{
+    font-size: 7rem;
+    border: none;
+    border-radius: 100px;
+    min-width: 100px;
+    margin: 0 10px;
+    background-color: dodgerblue;
+    cursor: pointer;
+}
+
+#games button:hover{
+    background-color: rgb(14, 110, 158);
+}
+
+#playerWindow, #computerWindow{
+    font-size: 2rem;
+}
+
+#resultWindow{
+    font-size: 6rem;
+    margin: 20px 0;
+}
+
+#scoreWindow{
+    font-size: 2rem;
+}
+
+.winner, #playerScore{
+    color: green;
+}
+
+.looser, #computerScore{
+    color: red;
+}

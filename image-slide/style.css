@@ -1,0 +1,41 @@
+.slider{
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider img{
+    width: 100%;
+    display: none;
+}
+
+img.showSlide{
+    display: block;
+    animation: fade;
+    /* animation-duration: 1s; */
+}
+
+.slider button{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.363);
+    color: white;
+}
+
+.next{
+    right: 0;
+}
+
+.prev{
+    left: 0;
+}
+
+@keyframes fade{
+    from {opacity: 0.5}
+    to {opacity: 1}
+}
